@@ -1,7 +1,2 @@
 User-agent: *
 Allow: /
-
-User-agent: Googlebot-Image
-Allow: /
-
-Sitemap: https://pharmacy-management-software.softhubd.com/sitemap.xml
